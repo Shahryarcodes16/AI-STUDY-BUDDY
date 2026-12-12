@@ -1,0 +1,31 @@
+# Dependencies and build outputs (EAS installs dependencies on the build server)
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native & keys
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Debug & OS
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+
+# Note: .env is intentionally NOT ignored here so EXPO_PUBLIC_* keys are bundled into the EAS APK build,
+# while .gitignore keeps .env out of your GitHub repository.
+.env*.local
+
+*.tsbuildinfo
+/ios
+/android
